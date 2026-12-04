@@ -1,0 +1,44 @@
+{
+  "name": "DuoVoyage — Couples Travel Explorer & Planner",
+  "short_name": "DuoVoyage",
+  "description": "Plan romantic getaways, join couple trips, and manage shared itineraries offline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7FA",
+  "theme_color": "#E11D48",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-512x512.svg",
+      "sizes": "72x72 96x96 128x128 144x144 152x152 192x192 384x384 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle", "social"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Swipe Couple Trips",
+      "short_name": "Swipe",
+      "description": "Discover planned couple getaways",
+      "url": "/?mode=discover",
+      "icons": [{ "src": "/icons/shortcut-swipe.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Plan a Trip",
+      "short_name": "Plan",
+      "description": "Build your custom couples itinerary",
+      "url": "/?mode=planner",
+      "icons": [{ "src": "/icons/shortcut-plan.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Post Your Trip Card",
+      "short_name": "Post",
+      "description": "Share your couple trip for others to join",
+      "url": "/?mode=post",
+      "icons": [{ "src": "/icons/shortcut-post.png", "sizes": "96x96" }]
+    }
+  ]
+}
